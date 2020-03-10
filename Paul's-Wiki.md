@@ -7,3 +7,6 @@
 
 ## Pylint Setting on Pycharm
 * https://www.youtube.com/watch?v=6_FMF9uUzHk
+
+## Django Reference
+* https://tutorial.djangogirls.org/ko
