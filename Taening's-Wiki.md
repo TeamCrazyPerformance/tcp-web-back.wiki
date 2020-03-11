@@ -7,6 +7,8 @@
 * https://dbdiagram.io/d/5e637a7b4495b02c3b87ec96
 #### DB Command Reference
 * https://pat.im/624
+#### MySQL and Django integration Reference
+* https://nov19.tistory.com/90
 
 ## _Pylint Setting on Pycharm_
 * https://www.youtube.com/watch?v=6_FMF9uUzHk
