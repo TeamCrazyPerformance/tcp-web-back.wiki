@@ -1,15 +1,18 @@
 # 참고사항
-## API Document
+## _API Document_
 * https://hackmd.io/W01loNlDT6uwodIl54xUMg?sync=&type=
 
-## DB Structure
+## _DB Reference_
+#### DB Structure
 * https://dbdiagram.io/d/5e637a7b4495b02c3b87ec96
+#### DB Command Reference
+* https://pat.im/624
 
-## Pylint Setting on Pycharm
+## _Pylint Setting on Pycharm_
 * https://www.youtube.com/watch?v=6_FMF9uUzHk
 
-## Django Reference
+## _Django Reference_
 * https://tutorial.djangogirls.org/ko
 
-## Git Commit Guideline
+## _Git Commit Guideline_
 * https://github.com/connect-foundation/2019-04/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C
