@@ -25,6 +25,8 @@
     https://yunhookim.tistory.com/7
   #### Django seperate settings.py Reference
     https://suwoni-codelab.com/django/2018/04/11/Django-setting-divide/
+  #### Django Secret Key Reference
+    https://wayhome25.github.io/django/2017/07/11/django-settings-secret-key/
 
 
 ## _Git&GitHub Reference_
