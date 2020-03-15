@@ -14,7 +14,10 @@
 * https://www.youtube.com/watch?v=6_FMF9uUzHk
 
 ## _Django Reference_
+#### Django Tutorial
 * https://tutorial.djangogirls.org/ko
+#### Django Rest Framework Reference
+* https://butter-shower.tistory.com/50?category=718374
 
 ## _Git Commit Guideline_
 * https://github.com/connect-foundation/2019-04/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C
