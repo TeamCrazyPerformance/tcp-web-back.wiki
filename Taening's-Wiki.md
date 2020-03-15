@@ -19,6 +19,8 @@
 #### Django Rest Framework Reference
 * https://butter-shower.tistory.com/50?category=718374
 * https://yunhookim.tistory.com/7
+#### Django seperate settings.py Reference
+* https://suwoni-codelab.com/django/2018/04/11/Django-setting-divide/
 
 ## _Git&GitHub Reference_
 #### Git Commit Guideline
