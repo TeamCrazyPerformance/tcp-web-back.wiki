@@ -20,5 +20,8 @@
 * https://butter-shower.tistory.com/50?category=718374
 * https://yunhookim.tistory.com/7
 
-## _Git Commit Guideline_
+## _Git && GitHub Reference_
+#### Git Commit Guideline
 * https://github.com/connect-foundation/2019-04/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C
+#### GitHub Concept Reference
+* https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial/
