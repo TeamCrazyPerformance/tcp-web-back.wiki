@@ -15,7 +15,7 @@
 
 ## _Python Reference_
   #### Python Dependency(pip) Reference
-    https://spoqa.github.io/2019/08/09/brand-new-python-dependency-manager-poetry.html
+    https://velog.io/@ground4ekd/python-requirements
 ## _Pylint Setting on Pycharm_
     https://www.youtube.com/watch?v=6_FMF9uUzHk
 
