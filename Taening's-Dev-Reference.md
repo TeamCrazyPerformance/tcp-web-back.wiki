@@ -2,7 +2,7 @@
     https://hackmd.io/W01loNlDT6uwodIl54xUMg?sync=&type=
 
 
-## _DB Reference_
+## _DataBase_
   #### DB Structure
     https://dbdiagram.io/d/5e637a7b4495b02c3b87ec96
   #### DB Command Reference
@@ -11,14 +11,14 @@
     https://nov19.tistory.com/90
 
 
-## _Python Reference_
+## _Python_
   #### Python Dependency(pip) Reference
     https://velog.io/@ground4ekd/python-requirements
 ## _Pylint Setting on Pycharm_
     https://www.youtube.com/watch?v=6_FMF9uUzHk
 
 
-## _Django Reference_
+## _Django_
   #### Django Tutorial
     https://tutorial.djangogirls.org/ko
   #### Django Rest Framework Reference
@@ -30,7 +30,7 @@
     https://wayhome25.github.io/django/2017/07/11/django-settings-secret-key/
 
 
-## _Git&GitHub Reference_
+## _Git&GitHub_
   #### Git Commit Guideline
     https://github.com/connect-foundation/2019-04/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C
   #### GitHub Concept Reference
