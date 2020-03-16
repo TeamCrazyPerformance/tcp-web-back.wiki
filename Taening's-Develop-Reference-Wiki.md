@@ -1,5 +1,3 @@
-# _**Taening's Develop Reference**_
-
 ## _API Document_
     https://hackmd.io/W01loNlDT6uwodIl54xUMg?sync=&type=
 
