@@ -13,6 +13,9 @@
     https://nov19.tistory.com/90
 
 
+## _Python Reference_
+  #### Python Dependency(pip) Reference
+    https://spoqa.github.io/2019/08/09/brand-new-python-dependency-manager-poetry.html
 ## _Pylint Setting on Pycharm_
     https://www.youtube.com/watch?v=6_FMF9uUzHk
 
