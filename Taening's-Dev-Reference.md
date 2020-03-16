@@ -1,5 +1,5 @@
 ## _API Document_
-    https://hackmd.io/W01loNlDT6uwodIl54xUMg?sync=&type=
+    https://hackmd.io/W01loNlDT6uwodIl54xUMg?sync=&type=*
 
 
 ## _DataBase_
