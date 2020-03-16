@@ -38,5 +38,5 @@
     https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial/
   #### _Commit Guideline_
     https://github.com/connect-foundation/2019-04/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C
-  #### _PR Guideline_
+  #### _Pull Requests(PR) Guideline_
     https://github.com/connect-foundation/2019-04/wiki/PR-guides
