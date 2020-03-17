@@ -31,6 +31,8 @@
     https://suwoni-codelab.com/django/2018/04/11/Django-setting-divide/
   #### _Secret Key Reference_
     https://wayhome25.github.io/django/2017/07/11/django-settings-secret-key/
+  #### _About models.py_
+    https://developer.mozilla.org/ko/docs/Learn/Server-side/Django/Models
 
 
 ## Git&GitHub
