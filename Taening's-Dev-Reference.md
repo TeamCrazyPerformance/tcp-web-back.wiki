@@ -35,6 +35,8 @@
     https://developer.mozilla.org/ko/docs/Learn/Server-side/Django/Models
   #### _Django MTV Pattern_
     https://itholic.github.io/django-mtv-pattern/
+  #### _How to create a foreign key from another model's table_ 
+    https://github.com/pjok1122/Django-Project-bulletin-board/tree/master/toy_project
 
 
 ## Git&GitHub
